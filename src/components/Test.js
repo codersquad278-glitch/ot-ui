@@ -65,7 +65,7 @@ const Test = () => {
 
   return (
     <div className='mb-5'>
-      <Button className='position-fixed end-0' onClick={fnLogout} variant="contained">Logout</Button>
+      <Button className='sticky-top end-0' onClick={fnLogout} variant="contained">Logout</Button>
       {
         questions.map((obj, index)=>{
           const {_id,que,type,opt1,opt2,opt3,opt4} = obj;
