@@ -65,7 +65,7 @@ const Test = () => {
 
   return (
     <div className='mb-5'>
-      <div className='sticky-top justify-content-end' >
+      <div className='sticky-top d-flex justify-content-end' >
         <Button className='btn' onClick={fnLogout} variant="contained">Logout</Button>
       </div>
       {
