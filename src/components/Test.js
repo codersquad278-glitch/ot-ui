@@ -78,7 +78,7 @@ const Test = () => {
           </Card>
         })
       }
-      <Button onClick={fnSubmit} variant="contained">Submit</Button>
+      <Button className='ml-3' onClick={fnSubmit} variant="contained">Submit</Button>
     </div>
   )
 }
